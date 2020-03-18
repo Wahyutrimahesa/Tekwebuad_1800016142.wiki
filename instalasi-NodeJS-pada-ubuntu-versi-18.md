@@ -19,4 +19,4 @@ C. Langkah Installasi NodeJs pada windows 10
 7. lalu pilih tempat untuk menaruh folder NodeJsnya
 8. pilih next saja 
 9. setelah itu pilih next hingga installasi selesai 
-10. dan inilah hasil instalasinya gk bisa ss
+10. dan inilah hasil instalasinya gk bisa ssnya 
